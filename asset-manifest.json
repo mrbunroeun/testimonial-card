@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/testimonial-card/static/css/main.0662e00d.css",
+    "main.js": "/testimonial-card/static/js/main.765fe53c.js",
+    "static/js/453.cacb0cbb.chunk.js": "/testimonial-card/static/js/453.cacb0cbb.chunk.js",
+    "static/media/image3.png": "/testimonial-card/static/media/image3.0a2d02f191844937a2f9.png",
+    "static/media/image2.png": "/testimonial-card/static/media/image2.20e01d8ff8b478ee65af.png",
+    "static/media/image1.png": "/testimonial-card/static/media/image1.d53be1e6525f57722d22.png",
+    "index.html": "/testimonial-card/index.html",
+    "main.0662e00d.css.map": "/testimonial-card/static/css/main.0662e00d.css.map",
+    "main.765fe53c.js.map": "/testimonial-card/static/js/main.765fe53c.js.map",
+    "453.cacb0cbb.chunk.js.map": "/testimonial-card/static/js/453.cacb0cbb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0662e00d.css",
+    "static/js/main.765fe53c.js"
+  ]
+}
