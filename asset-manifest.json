@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/testimonial-card/static/css/main.0662e00d.css",
-    "main.js": "/testimonial-card/static/js/main.2034f2c1.js",
+    "main.js": "/testimonial-card/static/js/main.f7110d32.js",
     "static/js/453.cacb0cbb.chunk.js": "/testimonial-card/static/js/453.cacb0cbb.chunk.js",
     "index.html": "/testimonial-card/index.html",
     "main.0662e00d.css.map": "/testimonial-card/static/css/main.0662e00d.css.map",
-    "main.2034f2c1.js.map": "/testimonial-card/static/js/main.2034f2c1.js.map",
+    "main.f7110d32.js.map": "/testimonial-card/static/js/main.f7110d32.js.map",
     "453.cacb0cbb.chunk.js.map": "/testimonial-card/static/js/453.cacb0cbb.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0662e00d.css",
-    "static/js/main.2034f2c1.js"
+    "static/js/main.f7110d32.js"
   ]
 }
